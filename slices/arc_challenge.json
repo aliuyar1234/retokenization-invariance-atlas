@@ -1,0 +1,1748 @@
+[
+  {
+    "dataset_index": 64,
+    "example_id": "arc_challenge:64",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 81,
+    "example_id": "arc_challenge:81",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 8,
+    "example_id": "arc_challenge:8",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 191,
+    "example_id": "arc_challenge:191",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 121,
+    "example_id": "arc_challenge:121",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 200,
+    "example_id": "arc_challenge:200",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 280,
+    "example_id": "arc_challenge:280",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 216,
+    "example_id": "arc_challenge:216",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 201,
+    "example_id": "arc_challenge:201",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 6,
+    "example_id": "arc_challenge:6",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 29,
+    "example_id": "arc_challenge:29",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 265,
+    "example_id": "arc_challenge:265",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 49,
+    "example_id": "arc_challenge:49",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 1,
+    "example_id": "arc_challenge:1",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 99,
+    "example_id": "arc_challenge:99",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 163,
+    "example_id": "arc_challenge:163",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 256,
+    "example_id": "arc_challenge:256",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 196,
+    "example_id": "arc_challenge:196",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 53,
+    "example_id": "arc_challenge:53",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 18,
+    "example_id": "arc_challenge:18",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 15,
+    "example_id": "arc_challenge:15",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 68,
+    "example_id": "arc_challenge:68",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 239,
+    "example_id": "arc_challenge:239",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 187,
+    "example_id": "arc_challenge:187",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 113,
+    "example_id": "arc_challenge:113",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 181,
+    "example_id": "arc_challenge:181",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 129,
+    "example_id": "arc_challenge:129",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 262,
+    "example_id": "arc_challenge:262",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 77,
+    "example_id": "arc_challenge:77",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 192,
+    "example_id": "arc_challenge:192",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 287,
+    "example_id": "arc_challenge:287",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 195,
+    "example_id": "arc_challenge:195",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 117,
+    "example_id": "arc_challenge:117",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 263,
+    "example_id": "arc_challenge:263",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 275,
+    "example_id": "arc_challenge:275",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 14,
+    "example_id": "arc_challenge:14",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 4,
+    "example_id": "arc_challenge:4",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 266,
+    "example_id": "arc_challenge:266",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 51,
+    "example_id": "arc_challenge:51",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 61,
+    "example_id": "arc_challenge:61",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 148,
+    "example_id": "arc_challenge:148",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 84,
+    "example_id": "arc_challenge:84",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 107,
+    "example_id": "arc_challenge:107",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 79,
+    "example_id": "arc_challenge:79",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 225,
+    "example_id": "arc_challenge:225",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 258,
+    "example_id": "arc_challenge:258",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 290,
+    "example_id": "arc_challenge:290",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 273,
+    "example_id": "arc_challenge:273",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 86,
+    "example_id": "arc_challenge:86",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 198,
+    "example_id": "arc_challenge:198",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 115,
+    "example_id": "arc_challenge:115",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 183,
+    "example_id": "arc_challenge:183",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 75,
+    "example_id": "arc_challenge:75",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 33,
+    "example_id": "arc_challenge:33",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 162,
+    "example_id": "arc_challenge:162",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 2,
+    "example_id": "arc_challenge:2",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 60,
+    "example_id": "arc_challenge:60",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 45,
+    "example_id": "arc_challenge:45",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 85,
+    "example_id": "arc_challenge:85",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 145,
+    "example_id": "arc_challenge:145",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 209,
+    "example_id": "arc_challenge:209",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 55,
+    "example_id": "arc_challenge:55",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 90,
+    "example_id": "arc_challenge:90",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 93,
+    "example_id": "arc_challenge:93",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 214,
+    "example_id": "arc_challenge:214",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 190,
+    "example_id": "arc_challenge:190",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 58,
+    "example_id": "arc_challenge:58",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 154,
+    "example_id": "arc_challenge:154",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 186,
+    "example_id": "arc_challenge:186",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 152,
+    "example_id": "arc_challenge:152",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 54,
+    "example_id": "arc_challenge:54",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 42,
+    "example_id": "arc_challenge:42",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 127,
+    "example_id": "arc_challenge:127",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 274,
+    "example_id": "arc_challenge:274",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 104,
+    "example_id": "arc_challenge:104",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 83,
+    "example_id": "arc_challenge:83",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 124,
+    "example_id": "arc_challenge:124",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 40,
+    "example_id": "arc_challenge:40",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 218,
+    "example_id": "arc_challenge:218",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 110,
+    "example_id": "arc_challenge:110",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 251,
+    "example_id": "arc_challenge:251",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 184,
+    "example_id": "arc_challenge:184",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 169,
+    "example_id": "arc_challenge:169",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 119,
+    "example_id": "arc_challenge:119",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 130,
+    "example_id": "arc_challenge:130",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 10,
+    "example_id": "arc_challenge:10",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 100,
+    "example_id": "arc_challenge:100",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 291,
+    "example_id": "arc_challenge:291",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 242,
+    "example_id": "arc_challenge:242",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 247,
+    "example_id": "arc_challenge:247",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 240,
+    "example_id": "arc_challenge:240",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 143,
+    "example_id": "arc_challenge:143",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 221,
+    "example_id": "arc_challenge:221",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 72,
+    "example_id": "arc_challenge:72",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 211,
+    "example_id": "arc_challenge:211",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 166,
+    "example_id": "arc_challenge:166",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 13,
+    "example_id": "arc_challenge:13",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 164,
+    "example_id": "arc_challenge:164",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 120,
+    "example_id": "arc_challenge:120",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 230,
+    "example_id": "arc_challenge:230",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 109,
+    "example_id": "arc_challenge:109",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 245,
+    "example_id": "arc_challenge:245",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 12,
+    "example_id": "arc_challenge:12",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 0,
+    "example_id": "arc_challenge:0",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 91,
+    "example_id": "arc_challenge:91",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 161,
+    "example_id": "arc_challenge:161",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 32,
+    "example_id": "arc_challenge:32",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 66,
+    "example_id": "arc_challenge:66",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 269,
+    "example_id": "arc_challenge:269",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 95,
+    "example_id": "arc_challenge:95",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 260,
+    "example_id": "arc_challenge:260",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 17,
+    "example_id": "arc_challenge:17",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 36,
+    "example_id": "arc_challenge:36",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 21,
+    "example_id": "arc_challenge:21",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 282,
+    "example_id": "arc_challenge:282",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 175,
+    "example_id": "arc_challenge:175",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 96,
+    "example_id": "arc_challenge:96",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 165,
+    "example_id": "arc_challenge:165",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 153,
+    "example_id": "arc_challenge:153",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 136,
+    "example_id": "arc_challenge:136",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 294,
+    "example_id": "arc_challenge:294",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 112,
+    "example_id": "arc_challenge:112",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 50,
+    "example_id": "arc_challenge:50",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 289,
+    "example_id": "arc_challenge:289",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 205,
+    "example_id": "arc_challenge:205",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 286,
+    "example_id": "arc_challenge:286",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 272,
+    "example_id": "arc_challenge:272",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 44,
+    "example_id": "arc_challenge:44",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 255,
+    "example_id": "arc_challenge:255",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 293,
+    "example_id": "arc_challenge:293",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 224,
+    "example_id": "arc_challenge:224",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 74,
+    "example_id": "arc_challenge:74",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 147,
+    "example_id": "arc_challenge:147",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 135,
+    "example_id": "arc_challenge:135",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 141,
+    "example_id": "arc_challenge:141",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 63,
+    "example_id": "arc_challenge:63",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 238,
+    "example_id": "arc_challenge:238",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 179,
+    "example_id": "arc_challenge:179",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 227,
+    "example_id": "arc_challenge:227",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 16,
+    "example_id": "arc_challenge:16",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 292,
+    "example_id": "arc_challenge:292",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 281,
+    "example_id": "arc_challenge:281",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 132,
+    "example_id": "arc_challenge:132",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 52,
+    "example_id": "arc_challenge:52",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 250,
+    "example_id": "arc_challenge:250",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 215,
+    "example_id": "arc_challenge:215",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 88,
+    "example_id": "arc_challenge:88",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 193,
+    "example_id": "arc_challenge:193",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 178,
+    "example_id": "arc_challenge:178",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 185,
+    "example_id": "arc_challenge:185",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 160,
+    "example_id": "arc_challenge:160",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 118,
+    "example_id": "arc_challenge:118",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 298,
+    "example_id": "arc_challenge:298",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 92,
+    "example_id": "arc_challenge:92",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 116,
+    "example_id": "arc_challenge:116",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 137,
+    "example_id": "arc_challenge:137",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 125,
+    "example_id": "arc_challenge:125",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 217,
+    "example_id": "arc_challenge:217",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 5,
+    "example_id": "arc_challenge:5",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 78,
+    "example_id": "arc_challenge:78",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 279,
+    "example_id": "arc_challenge:279",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 9,
+    "example_id": "arc_challenge:9",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 297,
+    "example_id": "arc_challenge:297",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 295,
+    "example_id": "arc_challenge:295",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 189,
+    "example_id": "arc_challenge:189",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 30,
+    "example_id": "arc_challenge:30",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 20,
+    "example_id": "arc_challenge:20",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 26,
+    "example_id": "arc_challenge:26",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 267,
+    "example_id": "arc_challenge:267",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 94,
+    "example_id": "arc_challenge:94",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 232,
+    "example_id": "arc_challenge:232",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 108,
+    "example_id": "arc_challenge:108",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 46,
+    "example_id": "arc_challenge:46",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 138,
+    "example_id": "arc_challenge:138",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 170,
+    "example_id": "arc_challenge:170",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 140,
+    "example_id": "arc_challenge:140",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 102,
+    "example_id": "arc_challenge:102",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 101,
+    "example_id": "arc_challenge:101",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 288,
+    "example_id": "arc_challenge:288",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 285,
+    "example_id": "arc_challenge:285",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 197,
+    "example_id": "arc_challenge:197",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 103,
+    "example_id": "arc_challenge:103",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 76,
+    "example_id": "arc_challenge:76",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 206,
+    "example_id": "arc_challenge:206",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 122,
+    "example_id": "arc_challenge:122",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 34,
+    "example_id": "arc_challenge:34",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 71,
+    "example_id": "arc_challenge:71",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 114,
+    "example_id": "arc_challenge:114",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 296,
+    "example_id": "arc_challenge:296",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 57,
+    "example_id": "arc_challenge:57",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 202,
+    "example_id": "arc_challenge:202",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 199,
+    "example_id": "arc_challenge:199",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 87,
+    "example_id": "arc_challenge:87",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 259,
+    "example_id": "arc_challenge:259",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 270,
+    "example_id": "arc_challenge:270",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 37,
+    "example_id": "arc_challenge:37",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 182,
+    "example_id": "arc_challenge:182",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 82,
+    "example_id": "arc_challenge:82",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 111,
+    "example_id": "arc_challenge:111",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 70,
+    "example_id": "arc_challenge:70",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 194,
+    "example_id": "arc_challenge:194",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 284,
+    "example_id": "arc_challenge:284",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 24,
+    "example_id": "arc_challenge:24",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 28,
+    "example_id": "arc_challenge:28",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 204,
+    "example_id": "arc_challenge:204",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 243,
+    "example_id": "arc_challenge:243",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 155,
+    "example_id": "arc_challenge:155",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 271,
+    "example_id": "arc_challenge:271",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 73,
+    "example_id": "arc_challenge:73",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 171,
+    "example_id": "arc_challenge:171",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 244,
+    "example_id": "arc_challenge:244",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 246,
+    "example_id": "arc_challenge:246",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 222,
+    "example_id": "arc_challenge:222",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 212,
+    "example_id": "arc_challenge:212",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 203,
+    "example_id": "arc_challenge:203",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 158,
+    "example_id": "arc_challenge:158",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 151,
+    "example_id": "arc_challenge:151",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 11,
+    "example_id": "arc_challenge:11",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 144,
+    "example_id": "arc_challenge:144",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 157,
+    "example_id": "arc_challenge:157",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 22,
+    "example_id": "arc_challenge:22",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 264,
+    "example_id": "arc_challenge:264",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 174,
+    "example_id": "arc_challenge:174",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 65,
+    "example_id": "arc_challenge:65",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 7,
+    "example_id": "arc_challenge:7",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 173,
+    "example_id": "arc_challenge:173",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 59,
+    "example_id": "arc_challenge:59",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 213,
+    "example_id": "arc_challenge:213",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 48,
+    "example_id": "arc_challenge:48",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 277,
+    "example_id": "arc_challenge:277",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 220,
+    "example_id": "arc_challenge:220",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 177,
+    "example_id": "arc_challenge:177",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 41,
+    "example_id": "arc_challenge:41",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 47,
+    "example_id": "arc_challenge:47",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 23,
+    "example_id": "arc_challenge:23",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 237,
+    "example_id": "arc_challenge:237",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 229,
+    "example_id": "arc_challenge:229",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 167,
+    "example_id": "arc_challenge:167",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 69,
+    "example_id": "arc_challenge:69",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 3,
+    "example_id": "arc_challenge:3",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 228,
+    "example_id": "arc_challenge:228",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 235,
+    "example_id": "arc_challenge:235",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 139,
+    "example_id": "arc_challenge:139",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 31,
+    "example_id": "arc_challenge:31",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 25,
+    "example_id": "arc_challenge:25",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 146,
+    "example_id": "arc_challenge:146",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 134,
+    "example_id": "arc_challenge:134",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 128,
+    "example_id": "arc_challenge:128",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 180,
+    "example_id": "arc_challenge:180",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 43,
+    "example_id": "arc_challenge:43",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 188,
+    "example_id": "arc_challenge:188",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 131,
+    "example_id": "arc_challenge:131",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 254,
+    "example_id": "arc_challenge:254",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 268,
+    "example_id": "arc_challenge:268",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 105,
+    "example_id": "arc_challenge:105",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 80,
+    "example_id": "arc_challenge:80",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 278,
+    "example_id": "arc_challenge:278",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 176,
+    "example_id": "arc_challenge:176",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 38,
+    "example_id": "arc_challenge:38",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 142,
+    "example_id": "arc_challenge:142",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 252,
+    "example_id": "arc_challenge:252",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 150,
+    "example_id": "arc_challenge:150",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 219,
+    "example_id": "arc_challenge:219",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 276,
+    "example_id": "arc_challenge:276",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 19,
+    "example_id": "arc_challenge:19",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 248,
+    "example_id": "arc_challenge:248",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 249,
+    "example_id": "arc_challenge:249",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 123,
+    "example_id": "arc_challenge:123",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 62,
+    "example_id": "arc_challenge:62",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 149,
+    "example_id": "arc_challenge:149",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 231,
+    "example_id": "arc_challenge:231",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 126,
+    "example_id": "arc_challenge:126",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 261,
+    "example_id": "arc_challenge:261",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 208,
+    "example_id": "arc_challenge:208",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 233,
+    "example_id": "arc_challenge:233",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 159,
+    "example_id": "arc_challenge:159",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 257,
+    "example_id": "arc_challenge:257",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 253,
+    "example_id": "arc_challenge:253",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 39,
+    "example_id": "arc_challenge:39",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 236,
+    "example_id": "arc_challenge:236",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 207,
+    "example_id": "arc_challenge:207",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 106,
+    "example_id": "arc_challenge:106",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 168,
+    "example_id": "arc_challenge:168",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 133,
+    "example_id": "arc_challenge:133",
+    "gold_label": "A",
+    "subject": null
+  },
+  {
+    "dataset_index": 223,
+    "example_id": "arc_challenge:223",
+    "gold_label": "D",
+    "subject": null
+  },
+  {
+    "dataset_index": 283,
+    "example_id": "arc_challenge:283",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 98,
+    "example_id": "arc_challenge:98",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 172,
+    "example_id": "arc_challenge:172",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 67,
+    "example_id": "arc_challenge:67",
+    "gold_label": "C",
+    "subject": null
+  },
+  {
+    "dataset_index": 27,
+    "example_id": "arc_challenge:27",
+    "gold_label": "B",
+    "subject": null
+  },
+  {
+    "dataset_index": 226,
+    "example_id": "arc_challenge:226",
+    "gold_label": "C",
+    "subject": null
+  }
+]

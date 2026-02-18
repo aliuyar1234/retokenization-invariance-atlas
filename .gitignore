@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+.venv/
+venv/
+
+# Build/package metadata
+build/
+dist/
+*.egg-info/
+
+# Project artifacts
+outputs/
+figures/
+paper/figures/
+paper/tables/
+
+# Logs and large run artifacts
+*.log
+*.parquet
+*.npz
+*.jsonl
+
+# Model and dataset caches
+.cache/
+cache/
+hf_cache/
+huggingface/
+models/
+*.safetensors
+*.bin
+*.pt
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.brf
+*.log
+*.nav
+*.out
+*.pdf
+*.snm
+*.synctex.gz
+*.toc
+*.fdb_latexmk
+*.fls
+*.lot
+*.lof
+
+# Internal docs / session artifacts
+AGENTS.md
+**/AGENTS.md
+codex/
+docs/decisions/
+docs/exec-plans/active/**
+outputs/handoff/
+paper/review/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

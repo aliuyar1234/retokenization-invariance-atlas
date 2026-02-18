@@ -1,0 +1,33 @@
+\section{Method}
+\subsection{Audit Protocol}
+For each accepted example, we evaluate clean prompts and typed perturbation operators \(O1\ldots O6\) with deterministic seeds. We score option letters via logprob-based deterministic decoding (with teacher-forced fallback when option token lengths differ).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig2.pdf}
+  \caption{Deterministic audit pipeline with paired gates, scoped perturbations, and mitigation branches.}
+  \label{fig:fig2}
+\end{figure}
+
+\subsection{Hard Gates}
+RIA enforces two mandatory inclusion gates before examples enter the main matrix:
+\begin{itemize}[leftmargin=1.2em]
+  \item \textbf{No truncation (G1/G15):} if one variant exceeds context budget, the entire paired example is dropped.
+  \item \textbf{Semantics invariance (G3 support):} scope-level semantic canonicalization must match between clean and perturbed variants.
+\end{itemize}
+This design removes two common confounds (context loss and meaning drift) from downstream comparisons.
+
+\subsection{Primary Metrics}
+For each cell (model, task, operator), we compute accuracy, \(\Delta\)Acc (pp), RIS \(=\text{Acc}_{pert}/\text{Acc}_{clean}\), flip-rate, and TD measures. TD-LCS on scope text is the primary mechanism variable.
+
+\subsection{Canonicalization Mitigation}
+We evaluate both \texttt{canon\_min} and \texttt{canon\_full}. Policy selection is deterministic and constrained by no-harm lower-bound criteria on clean inputs. Recoverability is reported as relative restoration from perturbed to canonicalized accuracy.
+
+\subsection{Ablations}
+We run ablations for:
+\begin{itemize}[leftmargin=1.2em]
+  \item Template dependence (A/B operator-rank stability),
+  \item Placement-seed robustness for whitespace injectors,
+  \item Canonicalization no-harm sensitivity.
+\end{itemize}
+All outputs are tied to machine-checkable acceptance gates.

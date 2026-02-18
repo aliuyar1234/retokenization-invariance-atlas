@@ -1,0 +1,58 @@
+\section{Results}
+\subsection{Headline Findings}
+Retokenization sensitivity is measurable after strict gating. The highest observed flip-rate is \RIAMaxFlipPct{} in \RIAMaxFlipModel{} on \RIAMaxFlipTask{} under operator \RIAMaxFlipOperator{}. Table~\ref{tab:top-flips} lists the most unstable cells.
+
+\input{tables/tab_top_flips.tex}
+
+\subsection{Mechanism Signal: TD vs Flips}
+The TD mechanism signal is positive in all six model-task settings (Table~\ref{tab:td-link}), but only \RIAGTenPass{} settings satisfy the stricter precommitted pass criterion. This supports a \emph{weak but consistent} linkage rather than a strong universal predictor.
+
+\input{tables/tab_td_link.tex}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig1.pdf}
+  \caption{Primary TD-LCS signatures: flip-rate and margin erosion rise with divergence.}
+  \label{fig:fig1}
+\end{figure}
+
+\subsection{Robustness Ablations}
+Template dependence and placement robustness gates fail under current thresholds: G6 median/min Spearman are \RIAGSixMedianRho{}/\RIAGSixMinRho{}, and G7 passes only \RIAGSevenOFourPass{} (O4) and \RIAGSevenOFivePass{} (O5), with maxima \(\mathrm{range(RIS)}=\) \RIAGSevenMaxRangeRIS{} and \(\mathrm{range(Flip)}=\) \RIAGSevenMaxRangeFlip{}.
+
+\input{tables/tab_template_dependence.tex}
+\input{tables/tab_placement_robustness.tex}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig4.pdf}
+  \caption{Ablation diagnostics: (A) template A/B operator-rank stability; (B) placement-seed robustness; (C) length-quartile sensitivity (mean $\Delta$Acc per example); (D) canonicalization no-harm CI lower bounds on clean inputs.}
+  \label{fig:fig4}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig5.pdf}
+  \caption{Character-level edits versus token divergence.}
+  \label{fig:fig5}
+\end{figure}
+
+\subsection{Mitigation: Recovery vs No-Harm}
+Canonicalization is useful in parts of the matrix, but no-harm lower bounds fail on MMLU for both policies in this run (\texttt{full} min CI low: \RIAGEightFullLow{} pp; \texttt{min} min CI low: \RIAGEightMinLow{} pp). Thus, canonicalization should be treated as an audited mitigation, not a universally safe preprocessor.
+
+\input{tables/tab_canon_noharm.tex}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth,trim=0.8cm 0.5cm 0.8cm 0.8cm,clip]{figures/fig3.pdf}
+  \caption{RIS/\(\Delta\)Acc atlas with recoverability overlay. Gains appear in parts of the matrix, but universal no-harm is not met.}
+  \label{fig:fig3}
+\end{figure}
+
+\subsection{Qualitative Diagnostics}
+Qualitative galleries and optional event-bin hotspot maps are retained in the artifact package for reviewer inspection, without extra inference-time computation.
+
+\subsection{Gate Context}
+Table~\ref{tab:gate-status} reports current gate outcomes. Under Path A framing, integrity gates are passed while selected robustness gates are reported as empirical findings.
+
+\input{tables/tab_gate_status.tex}
+\FloatBarrier

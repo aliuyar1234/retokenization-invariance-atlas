@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{array}
+\usepackage{siunitx}
+\usepackage{url}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{caption}
+
+\captionsetup{font=small,labelfont=bf}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black,
+  hypertexnames=false
+}
+
+\providecommand{\RIAMaxFlipPct}{N/A}
+\providecommand{\RIADataRows}{N/A}
+\providecommand{\RIAMaxFlipModel}{N/A}
+\providecommand{\RIAMaxFlipTask}{N/A}
+\providecommand{\RIAMaxFlipOperator}{N/A}
+\providecommand{\RIAGSixMedianRho}{N/A}
+\providecommand{\RIAGSixMinRho}{N/A}
+\providecommand{\RIAGSevenOFourPass}{N/A}
+\providecommand{\RIAGSevenOFivePass}{N/A}
+\providecommand{\RIAGSevenMaxRangeRIS}{N/A}
+\providecommand{\RIAGSevenMaxRangeFlip}{N/A}
+\providecommand{\RIAGEightFullLow}{N/A}
+\providecommand{\RIAGEightMinLow}{N/A}
+\providecommand{\RIAGTenPass}{N/A}
+\providecommand{\RIAGTenRhoMin}{N/A}
+\providecommand{\RIAGTenRhoMax}{N/A}
+\providecommand{\RIARecMean}{N/A}
+\IfFileExists{tables/key_numbers.tex}{\input{tables/key_numbers.tex}}{}
+
+\title{
+  When Formatting Flips Answers:\\
+  A Deterministic Atlas of Retokenization Sensitivity in LLM Evaluation
+}
+\author{
+  Ali Uyar\\
+  Independent Researcher
+}
+\date{February 2026}
+
+\begin{document}
+\maketitle
+
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/related}
+\input{sections/method}
+\input{sections/setup}
+\input{sections/results}
+\input{sections/limitations}
+\input{sections/reproducibility}
+\input{sections/conclusion}
+\input{sections/references}
+
+\end{document}

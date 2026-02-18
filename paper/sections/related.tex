@@ -1,0 +1,12 @@
+\section{Related Work}
+\textbf{Benchmark and QA evaluation datasets.}
+RIA uses established closed-form QA settings: BoolQ \cite{clark2019boolq}, ARC-Challenge \cite{clark2018arc}, and MMLU \cite{hendrycks2021mmlu}. Our contribution is not a new benchmark dataset, but a reliability layer on top of standard evaluation tasks.
+
+\textbf{Prompt and formatting sensitivity.}
+Prior literature shows that prompt phrasing and formatting can affect model behavior. RIA narrows this into a deterministic protocol for \emph{semantics-preserving} retokenization variants, with explicit scope controls and reproducibility gates.
+
+\textbf{Normalization and robustness reporting.}
+Text normalization is often used as preprocessing hygiene. RIA treats normalization as a mitigation candidate that must satisfy no-harm constraints under bootstrap uncertainty rather than being assumed safe by default.
+
+\textbf{Statistical discipline in large result matrices.}
+RIA precommits primary endpoints and separates primary, secondary, and exploratory outputs, aligning with best practice for avoiding post-hoc cherry-picking in many-cell evaluation matrices.

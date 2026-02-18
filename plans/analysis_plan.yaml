@@ -1,0 +1,83 @@
+version: 1.1
+
+primary:
+  models:
+    - google/gemma-2-2b-it
+    - meta-llama/Meta-Llama-3-8B-Instruct
+  tasks:
+    - boolq
+    - arc_challenge
+    - mmlu_subset
+
+  operators_core:
+    - O1
+    - O2
+    - O3
+    - O4
+    - O5
+    - O6
+
+  operator_families:
+    quotes: [O1, O2]
+    dashes: [O3]
+    whitespace_inject: [O4, O5]
+    wrap: [O6]
+
+  metrics:
+    - acc_clean
+    - acc_pert
+    - delta_acc_pp
+    - ris
+    - flip_rate
+    - td_lcs_scope
+    - spearman_td_lcs_vs_flip
+    - recoverability_full
+    - td_reduction_full
+    - no_harm_delta_acc_full
+
+  endpoints:
+    - name: family_aggregated_delta_acc_pp
+      aggregate_over: [tasks]
+      weighting: equal_tasks
+
+    - name: family_aggregated_flip_rate
+      aggregate_over: [tasks]
+      weighting: equal_tasks
+
+    - name: pooled_spearman_td_lcs_vs_flip
+      aggregate_over: [tasks, operators_core]
+      weighting: equal_examples
+
+secondary:
+  operators_optional: [O7, O8]
+  metrics:
+    - td_edit_scope
+    - spearman_td_edit_vs_flip
+    - margin
+    - abs_delta_margin
+    - recoverability_min
+    - td_reduction_min
+    - no_harm_delta_acc_min
+    - per_cell_tables
+    - hotspot_map
+
+exploratory:
+  fdr_cell_flags:
+    method: BH
+    q: 0.10
+    pvalue_source: bootstrap_p_two_sided
+
+integrity:
+  require_gates:
+    - G1
+    - G2
+    - G3
+    - G4
+    - G5
+    - G6
+    - G7
+    - G8
+    - G11
+    - G12
+    - G13
+    - G15

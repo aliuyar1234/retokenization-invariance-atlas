@@ -1,0 +1,7 @@
+$jobname = defined $ENV{'RIA_PAPER_JOBNAME'} ? $ENV{'RIA_PAPER_JOBNAME'} : 'ria-paper';
+$pdflatex = 'pdflatex -interaction=nonstopmode -halt-on-error %O %S';
+
+# Keep the PDF filename descriptive for both local runs and CI artifacts.
+# `latexmk` can be invoked from the repo root or a workflow runner; the env var
+# allows overrides (e.g., for dated bundles) without editing this file.
+$pdf_mode = 1;

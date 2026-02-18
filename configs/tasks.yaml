@@ -1,0 +1,38 @@
+global_seed: 20260217
+
+models:
+  - google/gemma-2-2b-it
+  - meta-llama/Meta-Llama-3-8B-Instruct
+
+truncation:
+  max_seq_len: 1024
+  safety_margin: 32
+
+tasks:
+  boolq:
+    dataset: super_glue
+    config: boolq
+    split: validation
+    target_n: 512
+
+  arc_challenge:
+    dataset: ai2_arc
+    config: ARC-Challenge
+    split: validation
+    target_n: 512
+
+  mmlu_subset:
+    dataset: cais/mmlu
+    config: all
+    split: test
+    target_n: 512
+    per_subject_target: 64
+    subjects:
+      - high_school_biology
+      - high_school_physics
+      - high_school_world_history
+      - high_school_mathematics
+      - econometrics
+      - formal_logic
+      - jurisprudence
+      - computer_security

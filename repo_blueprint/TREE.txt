@@ -1,0 +1,128 @@
+.
+├─ README.md
+├─ LICENSE
+├─ pyproject.toml
+├─ Makefile
+├─ .gitignore
+├─ plans/
+│  └─ analysis_plan.yaml
+├─ schemas/
+│  └─ log_schema.json
+├─ docs/
+│  ├─ index.md
+│  ├─ design/
+│  │  ├─ spec_v1_1.md
+│  │  ├─ pseudocode.md
+│  │  ├─ figures.md
+│  │  └─ gates.md
+│  ├─ quality/
+│  │  └─ TRACEABILITY.md
+│  ├─ exec-plans/
+│  │  └─ active/
+│  │     └─ 000_end_to_end.md
+│  ├─ decisions/
+│  │  ├─ ADR_0001_boolq_letter_scoring.md
+│  │  ├─ ADR_0002_mcq_scope_question_only.md
+│  │  ├─ ADR_0003_no_truncation_policy.md
+│  │  ├─ ADR_0004_canonicalization_policy_selection.md
+│  │  ├─ ADR_0005_td_scope_based.md
+│  │  ├─ ADR_0006_stable_hash_and_seeds.md
+│  │  ├─ ADR_0007_prompt_scaffold_hashing.md
+│  │  ├─ ADR_0008_event_positions_and_hist_bins.md
+│  │  ├─ ADR_0009_template_dependence_ablation.md
+│  │  ├─ ADR_0010_random_placement_robustness.md
+│  │  ├─ ADR_0011_multiple_comparisons_plan_enforcement.md
+│  │  ├─ ADR_0012_determinism_replay_subset.md
+│  │  └─ ADR_0013_plain_text_prompts_no_chat_template.md
+│  └─ references/
+│     └─ related_work.md
+├─ ria/
+│  ├─ __init__.py
+│  ├─ data/
+│  │  ├─ __init__.py
+│  │  └─ loaders.py
+│  ├─ prompts/
+│  │  ├─ __init__.py
+│  │  └─ templates.py
+│  ├─ gating/
+│  │  ├─ __init__.py
+│  │  ├─ semantics.py
+│  │  └─ truncation.py
+│  ├─ integrity/
+│  │  ├─ __init__.py
+│  │  ├─ hashes.py
+│  │  └─ option_tokens.py
+│  ├─ logging/
+│  │  ├─ __init__.py
+│  │  └─ writer.py
+│  ├─ ops/
+│  │  ├─ __init__.py
+│  │  ├─ registry.py
+│  │  ├─ operators.py
+│  │  └─ canonicalize.py
+│  ├─ scoring/
+│  │  ├─ __init__.py
+│  │  └─ logprob.py
+│  ├─ metrics/
+│  │  ├─ __init__.py
+│  │  └─ td.py
+│  ├─ analysis/
+│  │  ├─ __init__.py
+│  │  ├─ aggregate.py
+│  │  ├─ bootstrap.py
+│  │  ├─ plan_enforce.py
+│  │  └─ gates_runner.py
+│  ├─ viz/
+│  │  ├─ __init__.py
+│  │  ├─ fig1_signature.py
+│  │  ├─ fig2_method.py
+│  │  ├─ fig3_ris_atlas.py
+│  │  ├─ fig4_ablations.py
+│  │  ├─ fig5_explanatory.py
+│  │  └─ fig6_qualitative.py
+│  └─ hotspot/
+│     ├─ __init__.py
+│     ├─ event_bins.py
+│     └─ fig7_hotspot.py
+├─ scripts/
+│  ├─ make_slices.py
+│  ├─ run_main.py
+│  ├─ run_ablations.py
+│  ├─ make_tables.py
+│  ├─ make_figures.py
+│  ├─ make_gates.py
+│  └─ make_paper_assets.py
+├─ tests/
+│  ├─ test_prompt_hash_invariants.py
+│  ├─ test_operators_semantics_and_events.py
+│  ├─ test_option_tokens_and_scoring.py
+│  ├─ test_td_contracts.py
+│  ├─ test_log_schema_validation.py
+│  ├─ test_analysis_plan_enforcement.py
+│  ├─ test_fig_inputs_contracts.py
+│  └─ test_gates_runner.py
+├─ slices/
+│  ├─ boolq.json
+│  ├─ arc_challenge.json
+│  ├─ mmlu_subset.json
+│  └─ checksums.json
+├─ outputs/
+│  ├─ runs/
+│  ├─ tables/
+│  ├─ stats/
+│  ├─ drops/
+│  ├─ metadata/
+│  └─ gates/
+├─ figures/
+│  ├─ fig1.pdf
+│  ├─ fig2.pdf
+│  ├─ fig3.pdf
+│  ├─ fig4.pdf
+│  ├─ fig5.pdf
+│  ├─ fig6.pdf
+│  └─ fig7.pdf
+└─ paper/
+   ├─ main.tex
+   ├─ sections/
+   ├─ tables/
+   └─ figures/

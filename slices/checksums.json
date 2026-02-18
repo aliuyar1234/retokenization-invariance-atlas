@@ -1,0 +1,23 @@
+{
+  "global_seed": 20260217,
+  "max_seq_len": 1024,
+  "model_ids": [
+    "google/gemma-2-2b-it",
+    "meta-llama/Meta-Llama-3-8B-Instruct"
+  ],
+  "safety_margin": 32,
+  "tasks": {
+    "arc_challenge": {
+      "n_selected": 291,
+      "sha256_sorted_example_ids": "12e940b054afc5b9d94755abc4c6ab9d8ccf524a9926ff59ffed980b44cf5651"
+    },
+    "boolq": {
+      "n_selected": 512,
+      "sha256_sorted_example_ids": "69e06c81f2b2a2f3299d192995988eb7e007ad30a2efe3fa6383bda279331f25"
+    },
+    "mmlu_subset": {
+      "n_selected": 512,
+      "sha256_sorted_example_ids": "3db5cb27f83935c01fa351c7b36fad922ed0e3c19ece9e6a6deba4261640b172"
+    }
+  }
+}

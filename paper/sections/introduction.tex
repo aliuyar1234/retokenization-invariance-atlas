@@ -1,0 +1,14 @@
+\section{Introduction}
+Large-language-model evaluations often assume that semantically equivalent formatting variants are behaviorally interchangeable. In practice, small differences in whitespace, punctuation style, and wrapping can alter tokenization and, consequently, model decisions. This is especially important for closed-form multiple-choice evaluations where small score deltas can change rankings, regressions, and deployment decisions.
+
+This paper focuses on \emph{evaluation reliability}, not adversarial attacks. We ask: if content semantics are preserved and truncation is prevented, how much decision instability remains under everyday formatting variants?
+
+We contribute a deterministic audit protocol and an artifact-complete benchmark package:
+\begin{itemize}[leftmargin=1.2em]
+  \item \textbf{Paired, gate-enforced design.} Every included example passes no-truncation and semantics-preservation checks across clean, perturbed, and canonicalized variants.
+  \item \textbf{Scope-local mechanism metric.} We compute TD on perturbation scope only (not whole prompt wrappers), then link TD to flips and margin shifts.
+  \item \textbf{Mitigation with safety accounting.} We evaluate canonicalization recovery and explicitly test no-harm on clean inputs.
+  \item \textbf{Reviewer-facing robustness ablations.} We include template dependence, placement-seed robustness, and deterministic replay checks.
+\end{itemize}
+
+The resulting picture is mixed but informative: integrity gates pass, while several robustness gates fail under strict precommitted thresholds. Under Path A framing, these are reported as empirical findings, not retroactively redefined criteria.

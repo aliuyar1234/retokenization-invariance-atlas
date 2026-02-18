@@ -1,0 +1,18 @@
+\section{Reproducibility Statement}
+The artifact includes deterministic seeds, slice checksums, schema-validated JSONL logs, per-gate evidence CSVs, and scripted table/figure generation.
+
+\textbf{Primary commands}:
+\begin{verbatim}
+make tables
+make figs
+make gates
+make paper_assets
+\end{verbatim}
+
+Key reproducibility controls:
+\begin{itemize}[leftmargin=1.2em]
+  \item Stable hash-based seeding for task, subject, and operator placement.
+  \item Gate-enforced paired inclusion for truncation and semantics invariance.
+  \item Determinism replay subset with prediction and score tolerance checks.
+  \item Analysis-plan enforcement preventing out-of-plan primary outputs.
+\end{itemize}

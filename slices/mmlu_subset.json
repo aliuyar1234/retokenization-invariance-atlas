@@ -1,0 +1,3074 @@
+[
+  {
+    "dataset_index": 2777,
+    "example_id": "mmlu_subset:high_school_biology:2777",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2455,
+    "example_id": "mmlu_subset:formal_logic:2455",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1503,
+    "example_id": "mmlu_subset:computer_security:1503",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4738,
+    "example_id": "mmlu_subset:high_school_physics:4738",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2733,
+    "example_id": "mmlu_subset:high_school_biology:2733",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4787,
+    "example_id": "mmlu_subset:high_school_physics:4787",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1529,
+    "example_id": "mmlu_subset:computer_security:1529",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2746,
+    "example_id": "mmlu_subset:high_school_biology:2746",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1491,
+    "example_id": "mmlu_subset:computer_security:1491",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 5890,
+    "example_id": "mmlu_subset:high_school_world_history:5890",
+    "gold_label": "D",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2458,
+    "example_id": "mmlu_subset:formal_logic:2458",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6661,
+    "example_id": "mmlu_subset:jurisprudence:6661",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6017,
+    "example_id": "mmlu_subset:high_school_world_history:6017",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6647,
+    "example_id": "mmlu_subset:jurisprudence:6647",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1918,
+    "example_id": "mmlu_subset:econometrics:1918",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2895,
+    "example_id": "mmlu_subset:high_school_biology:2895",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2506,
+    "example_id": "mmlu_subset:formal_logic:2506",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1838,
+    "example_id": "mmlu_subset:econometrics:1838",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1864,
+    "example_id": "mmlu_subset:econometrics:1864",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1512,
+    "example_id": "mmlu_subset:computer_security:1512",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1828,
+    "example_id": "mmlu_subset:econometrics:1828",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2864,
+    "example_id": "mmlu_subset:high_school_biology:2864",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2824,
+    "example_id": "mmlu_subset:high_school_biology:2824",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4245,
+    "example_id": "mmlu_subset:high_school_mathematics:4245",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2950,
+    "example_id": "mmlu_subset:high_school_biology:2950",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 5901,
+    "example_id": "mmlu_subset:high_school_world_history:5901",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4332,
+    "example_id": "mmlu_subset:high_school_mathematics:4332",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2453,
+    "example_id": "mmlu_subset:formal_logic:2453",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4413,
+    "example_id": "mmlu_subset:high_school_mathematics:4413",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2868,
+    "example_id": "mmlu_subset:high_school_biology:2868",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2485,
+    "example_id": "mmlu_subset:formal_logic:2485",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4822,
+    "example_id": "mmlu_subset:high_school_physics:4822",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6623,
+    "example_id": "mmlu_subset:jurisprudence:6623",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4804,
+    "example_id": "mmlu_subset:high_school_physics:4804",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 5985,
+    "example_id": "mmlu_subset:high_school_world_history:5985",
+    "gold_label": "D",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2914,
+    "example_id": "mmlu_subset:high_school_biology:2914",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1888,
+    "example_id": "mmlu_subset:econometrics:1888",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 6598,
+    "example_id": "mmlu_subset:jurisprudence:6598",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4482,
+    "example_id": "mmlu_subset:high_school_mathematics:4482",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4816,
+    "example_id": "mmlu_subset:high_school_physics:4816",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2789,
+    "example_id": "mmlu_subset:high_school_biology:2789",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1856,
+    "example_id": "mmlu_subset:econometrics:1856",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1488,
+    "example_id": "mmlu_subset:computer_security:1488",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1544,
+    "example_id": "mmlu_subset:computer_security:1544",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4802,
+    "example_id": "mmlu_subset:high_school_physics:4802",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2461,
+    "example_id": "mmlu_subset:formal_logic:2461",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4478,
+    "example_id": "mmlu_subset:high_school_mathematics:4478",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4827,
+    "example_id": "mmlu_subset:high_school_physics:4827",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2454,
+    "example_id": "mmlu_subset:formal_logic:2454",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 5989,
+    "example_id": "mmlu_subset:high_school_world_history:5989",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6619,
+    "example_id": "mmlu_subset:jurisprudence:6619",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 5991,
+    "example_id": "mmlu_subset:high_school_world_history:5991",
+    "gold_label": "D",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2464,
+    "example_id": "mmlu_subset:formal_logic:2464",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1853,
+    "example_id": "mmlu_subset:econometrics:1853",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2466,
+    "example_id": "mmlu_subset:formal_logic:2466",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1881,
+    "example_id": "mmlu_subset:econometrics:1881",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2771,
+    "example_id": "mmlu_subset:high_school_biology:2771",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4764,
+    "example_id": "mmlu_subset:high_school_physics:4764",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 4368,
+    "example_id": "mmlu_subset:high_school_mathematics:4368",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1559,
+    "example_id": "mmlu_subset:computer_security:1559",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 6612,
+    "example_id": "mmlu_subset:jurisprudence:6612",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1546,
+    "example_id": "mmlu_subset:computer_security:1546",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1837,
+    "example_id": "mmlu_subset:econometrics:1837",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2521,
+    "example_id": "mmlu_subset:formal_logic:2521",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 2842,
+    "example_id": "mmlu_subset:high_school_biology:2842",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4487,
+    "example_id": "mmlu_subset:high_school_mathematics:4487",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4798,
+    "example_id": "mmlu_subset:high_school_physics:4798",
+    "gold_label": "A",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6011,
+    "example_id": "mmlu_subset:high_school_world_history:6011",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4835,
+    "example_id": "mmlu_subset:high_school_physics:4835",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2871,
+    "example_id": "mmlu_subset:high_school_biology:2871",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 6020,
+    "example_id": "mmlu_subset:high_school_world_history:6020",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6565,
+    "example_id": "mmlu_subset:jurisprudence:6565",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6573,
+    "example_id": "mmlu_subset:jurisprudence:6573",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1833,
+    "example_id": "mmlu_subset:econometrics:1833",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4877,
+    "example_id": "mmlu_subset:high_school_physics:4877",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 4268,
+    "example_id": "mmlu_subset:high_school_mathematics:4268",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 6648,
+    "example_id": "mmlu_subset:jurisprudence:6648",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4305,
+    "example_id": "mmlu_subset:high_school_mathematics:4305",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4788,
+    "example_id": "mmlu_subset:high_school_physics:4788",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6607,
+    "example_id": "mmlu_subset:jurisprudence:6607",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1816,
+    "example_id": "mmlu_subset:econometrics:1816",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2717,
+    "example_id": "mmlu_subset:high_school_biology:2717",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 6628,
+    "example_id": "mmlu_subset:jurisprudence:6628",
+    "gold_label": "D",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2875,
+    "example_id": "mmlu_subset:high_school_biology:2875",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1912,
+    "example_id": "mmlu_subset:econometrics:1912",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2690,
+    "example_id": "mmlu_subset:high_school_biology:2690",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1894,
+    "example_id": "mmlu_subset:econometrics:1894",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2961,
+    "example_id": "mmlu_subset:high_school_biology:2961",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2705,
+    "example_id": "mmlu_subset:high_school_biology:2705",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2713,
+    "example_id": "mmlu_subset:high_school_biology:2713",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1879,
+    "example_id": "mmlu_subset:econometrics:1879",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1913,
+    "example_id": "mmlu_subset:econometrics:1913",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 6620,
+    "example_id": "mmlu_subset:jurisprudence:6620",
+    "gold_label": "D",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6027,
+    "example_id": "mmlu_subset:high_school_world_history:6027",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2544,
+    "example_id": "mmlu_subset:formal_logic:2544",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1477,
+    "example_id": "mmlu_subset:computer_security:1477",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4277,
+    "example_id": "mmlu_subset:high_school_mathematics:4277",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 6029,
+    "example_id": "mmlu_subset:high_school_world_history:6029",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2474,
+    "example_id": "mmlu_subset:formal_logic:2474",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1517,
+    "example_id": "mmlu_subset:computer_security:1517",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2958,
+    "example_id": "mmlu_subset:high_school_biology:2958",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4847,
+    "example_id": "mmlu_subset:high_school_physics:4847",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 4340,
+    "example_id": "mmlu_subset:high_school_mathematics:4340",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 6596,
+    "example_id": "mmlu_subset:jurisprudence:6596",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1556,
+    "example_id": "mmlu_subset:computer_security:1556",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4873,
+    "example_id": "mmlu_subset:high_school_physics:4873",
+    "gold_label": "A",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1903,
+    "example_id": "mmlu_subset:econometrics:1903",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 6617,
+    "example_id": "mmlu_subset:jurisprudence:6617",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1891,
+    "example_id": "mmlu_subset:econometrics:1891",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4254,
+    "example_id": "mmlu_subset:high_school_mathematics:4254",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2841,
+    "example_id": "mmlu_subset:high_school_biology:2841",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1497,
+    "example_id": "mmlu_subset:computer_security:1497",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2556,
+    "example_id": "mmlu_subset:formal_logic:2556",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4864,
+    "example_id": "mmlu_subset:high_school_physics:4864",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2564,
+    "example_id": "mmlu_subset:formal_logic:2564",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 2488,
+    "example_id": "mmlu_subset:formal_logic:2488",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6616,
+    "example_id": "mmlu_subset:jurisprudence:6616",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2965,
+    "example_id": "mmlu_subset:high_school_biology:2965",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 5929,
+    "example_id": "mmlu_subset:high_school_world_history:5929",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6669,
+    "example_id": "mmlu_subset:jurisprudence:6669",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6657,
+    "example_id": "mmlu_subset:jurisprudence:6657",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 5969,
+    "example_id": "mmlu_subset:high_school_world_history:5969",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4819,
+    "example_id": "mmlu_subset:high_school_physics:4819",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1500,
+    "example_id": "mmlu_subset:computer_security:1500",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1527,
+    "example_id": "mmlu_subset:computer_security:1527",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 6026,
+    "example_id": "mmlu_subset:high_school_world_history:6026",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4491,
+    "example_id": "mmlu_subset:high_school_mathematics:4491",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1839,
+    "example_id": "mmlu_subset:econometrics:1839",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2693,
+    "example_id": "mmlu_subset:high_school_biology:2693",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 5954,
+    "example_id": "mmlu_subset:high_school_world_history:5954",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1473,
+    "example_id": "mmlu_subset:computer_security:1473",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4358,
+    "example_id": "mmlu_subset:high_school_mathematics:4358",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4276,
+    "example_id": "mmlu_subset:high_school_mathematics:4276",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1511,
+    "example_id": "mmlu_subset:computer_security:1511",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 6579,
+    "example_id": "mmlu_subset:jurisprudence:6579",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6039,
+    "example_id": "mmlu_subset:high_school_world_history:6039",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4349,
+    "example_id": "mmlu_subset:high_school_mathematics:4349",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2495,
+    "example_id": "mmlu_subset:formal_logic:2495",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6659,
+    "example_id": "mmlu_subset:jurisprudence:6659",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4484,
+    "example_id": "mmlu_subset:high_school_mathematics:4484",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 5898,
+    "example_id": "mmlu_subset:high_school_world_history:5898",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2559,
+    "example_id": "mmlu_subset:formal_logic:2559",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1557,
+    "example_id": "mmlu_subset:computer_security:1557",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2724,
+    "example_id": "mmlu_subset:high_school_biology:2724",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4266,
+    "example_id": "mmlu_subset:high_school_mathematics:4266",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2561,
+    "example_id": "mmlu_subset:formal_logic:2561",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1519,
+    "example_id": "mmlu_subset:computer_security:1519",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1492,
+    "example_id": "mmlu_subset:computer_security:1492",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1841,
+    "example_id": "mmlu_subset:econometrics:1841",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1490,
+    "example_id": "mmlu_subset:computer_security:1490",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2507,
+    "example_id": "mmlu_subset:formal_logic:2507",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6041,
+    "example_id": "mmlu_subset:high_school_world_history:6041",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2518,
+    "example_id": "mmlu_subset:formal_logic:2518",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6632,
+    "example_id": "mmlu_subset:jurisprudence:6632",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1849,
+    "example_id": "mmlu_subset:econometrics:1849",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2787,
+    "example_id": "mmlu_subset:high_school_biology:2787",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1510,
+    "example_id": "mmlu_subset:computer_security:1510",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2499,
+    "example_id": "mmlu_subset:formal_logic:2499",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 5950,
+    "example_id": "mmlu_subset:high_school_world_history:5950",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1874,
+    "example_id": "mmlu_subset:econometrics:1874",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4837,
+    "example_id": "mmlu_subset:high_school_physics:4837",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 4875,
+    "example_id": "mmlu_subset:high_school_physics:4875",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1472,
+    "example_id": "mmlu_subset:computer_security:1472",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 5936,
+    "example_id": "mmlu_subset:high_school_world_history:5936",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1808,
+    "example_id": "mmlu_subset:econometrics:1808",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4409,
+    "example_id": "mmlu_subset:high_school_mathematics:4409",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 5984,
+    "example_id": "mmlu_subset:high_school_world_history:5984",
+    "gold_label": "D",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2500,
+    "example_id": "mmlu_subset:formal_logic:2500",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6580,
+    "example_id": "mmlu_subset:jurisprudence:6580",
+    "gold_label": "D",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4752,
+    "example_id": "mmlu_subset:high_school_physics:4752",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2463,
+    "example_id": "mmlu_subset:formal_logic:2463",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4450,
+    "example_id": "mmlu_subset:high_school_mathematics:4450",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1908,
+    "example_id": "mmlu_subset:econometrics:1908",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2782,
+    "example_id": "mmlu_subset:high_school_biology:2782",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2558,
+    "example_id": "mmlu_subset:formal_logic:2558",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 5961,
+    "example_id": "mmlu_subset:high_school_world_history:5961",
+    "gold_label": "D",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4740,
+    "example_id": "mmlu_subset:high_school_physics:4740",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1914,
+    "example_id": "mmlu_subset:econometrics:1914",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 5999,
+    "example_id": "mmlu_subset:high_school_world_history:5999",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4782,
+    "example_id": "mmlu_subset:high_school_physics:4782",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 4867,
+    "example_id": "mmlu_subset:high_school_physics:4867",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6622,
+    "example_id": "mmlu_subset:jurisprudence:6622",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2491,
+    "example_id": "mmlu_subset:formal_logic:2491",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 5863,
+    "example_id": "mmlu_subset:high_school_world_history:5863",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4278,
+    "example_id": "mmlu_subset:high_school_mathematics:4278",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 5856,
+    "example_id": "mmlu_subset:high_school_world_history:5856",
+    "gold_label": "D",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1514,
+    "example_id": "mmlu_subset:computer_security:1514",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1536,
+    "example_id": "mmlu_subset:computer_security:1536",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2813,
+    "example_id": "mmlu_subset:high_school_biology:2813",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2846,
+    "example_id": "mmlu_subset:high_school_biology:2846",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4878,
+    "example_id": "mmlu_subset:high_school_physics:4878",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1845,
+    "example_id": "mmlu_subset:econometrics:1845",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4423,
+    "example_id": "mmlu_subset:high_school_mathematics:4423",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1869,
+    "example_id": "mmlu_subset:econometrics:1869",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4862,
+    "example_id": "mmlu_subset:high_school_physics:4862",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2530,
+    "example_id": "mmlu_subset:formal_logic:2530",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 2792,
+    "example_id": "mmlu_subset:high_school_biology:2792",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 5979,
+    "example_id": "mmlu_subset:high_school_world_history:5979",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1478,
+    "example_id": "mmlu_subset:computer_security:1478",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2547,
+    "example_id": "mmlu_subset:formal_logic:2547",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1494,
+    "example_id": "mmlu_subset:computer_security:1494",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2974,
+    "example_id": "mmlu_subset:high_school_biology:2974",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4371,
+    "example_id": "mmlu_subset:high_school_mathematics:4371",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1814,
+    "example_id": "mmlu_subset:econometrics:1814",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2478,
+    "example_id": "mmlu_subset:formal_logic:2478",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4465,
+    "example_id": "mmlu_subset:high_school_mathematics:4465",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2769,
+    "example_id": "mmlu_subset:high_school_biology:2769",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 6587,
+    "example_id": "mmlu_subset:jurisprudence:6587",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1499,
+    "example_id": "mmlu_subset:computer_security:1499",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1534,
+    "example_id": "mmlu_subset:computer_security:1534",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2555,
+    "example_id": "mmlu_subset:formal_logic:2555",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4876,
+    "example_id": "mmlu_subset:high_school_physics:4876",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1508,
+    "example_id": "mmlu_subset:computer_security:1508",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2757,
+    "example_id": "mmlu_subset:high_school_biology:2757",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4766,
+    "example_id": "mmlu_subset:high_school_physics:4766",
+    "gold_label": "A",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1548,
+    "example_id": "mmlu_subset:computer_security:1548",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1831,
+    "example_id": "mmlu_subset:econometrics:1831",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4756,
+    "example_id": "mmlu_subset:high_school_physics:4756",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1565,
+    "example_id": "mmlu_subset:computer_security:1565",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2972,
+    "example_id": "mmlu_subset:high_school_biology:2972",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 6635,
+    "example_id": "mmlu_subset:jurisprudence:6635",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2448,
+    "example_id": "mmlu_subset:formal_logic:2448",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4748,
+    "example_id": "mmlu_subset:high_school_physics:4748",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1865,
+    "example_id": "mmlu_subset:econometrics:1865",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2850,
+    "example_id": "mmlu_subset:high_school_biology:2850",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2886,
+    "example_id": "mmlu_subset:high_school_biology:2886",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4790,
+    "example_id": "mmlu_subset:high_school_physics:4790",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1824,
+    "example_id": "mmlu_subset:econometrics:1824",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4382,
+    "example_id": "mmlu_subset:high_school_mathematics:4382",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1570,
+    "example_id": "mmlu_subset:computer_security:1570",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2562,
+    "example_id": "mmlu_subset:formal_logic:2562",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1843,
+    "example_id": "mmlu_subset:econometrics:1843",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4274,
+    "example_id": "mmlu_subset:high_school_mathematics:4274",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1862,
+    "example_id": "mmlu_subset:econometrics:1862",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1844,
+    "example_id": "mmlu_subset:econometrics:1844",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4389,
+    "example_id": "mmlu_subset:high_school_mathematics:4389",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1505,
+    "example_id": "mmlu_subset:computer_security:1505",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2795,
+    "example_id": "mmlu_subset:high_school_biology:2795",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 6568,
+    "example_id": "mmlu_subset:jurisprudence:6568",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6578,
+    "example_id": "mmlu_subset:jurisprudence:6578",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1880,
+    "example_id": "mmlu_subset:econometrics:1880",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1815,
+    "example_id": "mmlu_subset:econometrics:1815",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1479,
+    "example_id": "mmlu_subset:computer_security:1479",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2687,
+    "example_id": "mmlu_subset:high_school_biology:2687",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2814,
+    "example_id": "mmlu_subset:high_school_biology:2814",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4856,
+    "example_id": "mmlu_subset:high_school_physics:4856",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6602,
+    "example_id": "mmlu_subset:jurisprudence:6602",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2799,
+    "example_id": "mmlu_subset:high_school_biology:2799",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2706,
+    "example_id": "mmlu_subset:high_school_biology:2706",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1890,
+    "example_id": "mmlu_subset:econometrics:1890",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4280,
+    "example_id": "mmlu_subset:high_school_mathematics:4280",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 6077,
+    "example_id": "mmlu_subset:high_school_world_history:6077",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1541,
+    "example_id": "mmlu_subset:computer_security:1541",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2496,
+    "example_id": "mmlu_subset:formal_logic:2496",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1560,
+    "example_id": "mmlu_subset:computer_security:1560",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1861,
+    "example_id": "mmlu_subset:econometrics:1861",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2490,
+    "example_id": "mmlu_subset:formal_logic:2490",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1537,
+    "example_id": "mmlu_subset:computer_security:1537",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4761,
+    "example_id": "mmlu_subset:high_school_physics:4761",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1907,
+    "example_id": "mmlu_subset:econometrics:1907",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4414,
+    "example_id": "mmlu_subset:high_school_mathematics:4414",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 5916,
+    "example_id": "mmlu_subset:high_school_world_history:5916",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2543,
+    "example_id": "mmlu_subset:formal_logic:2543",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6639,
+    "example_id": "mmlu_subset:jurisprudence:6639",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1493,
+    "example_id": "mmlu_subset:computer_security:1493",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 6055,
+    "example_id": "mmlu_subset:high_school_world_history:6055",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4803,
+    "example_id": "mmlu_subset:high_school_physics:4803",
+    "gold_label": "A",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1900,
+    "example_id": "mmlu_subset:econometrics:1900",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 6049,
+    "example_id": "mmlu_subset:high_school_world_history:6049",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4306,
+    "example_id": "mmlu_subset:high_school_mathematics:4306",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4783,
+    "example_id": "mmlu_subset:high_school_physics:4783",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6658,
+    "example_id": "mmlu_subset:jurisprudence:6658",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1809,
+    "example_id": "mmlu_subset:econometrics:1809",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2554,
+    "example_id": "mmlu_subset:formal_logic:2554",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4853,
+    "example_id": "mmlu_subset:high_school_physics:4853",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 4447,
+    "example_id": "mmlu_subset:high_school_mathematics:4447",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2445,
+    "example_id": "mmlu_subset:formal_logic:2445",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1480,
+    "example_id": "mmlu_subset:computer_security:1480",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 6630,
+    "example_id": "mmlu_subset:jurisprudence:6630",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2514,
+    "example_id": "mmlu_subset:formal_logic:2514",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1486,
+    "example_id": "mmlu_subset:computer_security:1486",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1482,
+    "example_id": "mmlu_subset:computer_security:1482",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 6621,
+    "example_id": "mmlu_subset:jurisprudence:6621",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2470,
+    "example_id": "mmlu_subset:formal_logic:2470",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 2917,
+    "example_id": "mmlu_subset:high_school_biology:2917",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2937,
+    "example_id": "mmlu_subset:high_school_biology:2937",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 5970,
+    "example_id": "mmlu_subset:high_school_world_history:5970",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1855,
+    "example_id": "mmlu_subset:econometrics:1855",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 6065,
+    "example_id": "mmlu_subset:high_school_world_history:6065",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4333,
+    "example_id": "mmlu_subset:high_school_mathematics:4333",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4871,
+    "example_id": "mmlu_subset:high_school_physics:4871",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1919,
+    "example_id": "mmlu_subset:econometrics:1919",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1878,
+    "example_id": "mmlu_subset:econometrics:1878",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 5885,
+    "example_id": "mmlu_subset:high_school_world_history:5885",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6634,
+    "example_id": "mmlu_subset:jurisprudence:6634",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1867,
+    "example_id": "mmlu_subset:econometrics:1867",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1496,
+    "example_id": "mmlu_subset:computer_security:1496",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4755,
+    "example_id": "mmlu_subset:high_school_physics:4755",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 4262,
+    "example_id": "mmlu_subset:high_school_mathematics:4262",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4843,
+    "example_id": "mmlu_subset:high_school_physics:4843",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1917,
+    "example_id": "mmlu_subset:econometrics:1917",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 6032,
+    "example_id": "mmlu_subset:high_school_world_history:6032",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6040,
+    "example_id": "mmlu_subset:high_school_world_history:6040",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 5914,
+    "example_id": "mmlu_subset:high_school_world_history:5914",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2523,
+    "example_id": "mmlu_subset:formal_logic:2523",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4256,
+    "example_id": "mmlu_subset:high_school_mathematics:4256",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4770,
+    "example_id": "mmlu_subset:high_school_physics:4770",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6007,
+    "example_id": "mmlu_subset:high_school_world_history:6007",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 5887,
+    "example_id": "mmlu_subset:high_school_world_history:5887",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2473,
+    "example_id": "mmlu_subset:formal_logic:2473",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4400,
+    "example_id": "mmlu_subset:high_school_mathematics:4400",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 5904,
+    "example_id": "mmlu_subset:high_school_world_history:5904",
+    "gold_label": "D",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1515,
+    "example_id": "mmlu_subset:computer_security:1515",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 6574,
+    "example_id": "mmlu_subset:jurisprudence:6574",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4416,
+    "example_id": "mmlu_subset:high_school_mathematics:4416",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4392,
+    "example_id": "mmlu_subset:high_school_mathematics:4392",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4791,
+    "example_id": "mmlu_subset:high_school_physics:4791",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 4325,
+    "example_id": "mmlu_subset:high_school_mathematics:4325",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 5971,
+    "example_id": "mmlu_subset:high_school_world_history:5971",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6643,
+    "example_id": "mmlu_subset:jurisprudence:6643",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6585,
+    "example_id": "mmlu_subset:jurisprudence:6585",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6664,
+    "example_id": "mmlu_subset:jurisprudence:6664",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2567,
+    "example_id": "mmlu_subset:formal_logic:2567",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6649,
+    "example_id": "mmlu_subset:jurisprudence:6649",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1904,
+    "example_id": "mmlu_subset:econometrics:1904",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 6014,
+    "example_id": "mmlu_subset:high_school_world_history:6014",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4456,
+    "example_id": "mmlu_subset:high_school_mathematics:4456",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4495,
+    "example_id": "mmlu_subset:high_school_mathematics:4495",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2956,
+    "example_id": "mmlu_subset:high_school_biology:2956",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2526,
+    "example_id": "mmlu_subset:formal_logic:2526",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 5912,
+    "example_id": "mmlu_subset:high_school_world_history:5912",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4844,
+    "example_id": "mmlu_subset:high_school_physics:4844",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 5987,
+    "example_id": "mmlu_subset:high_school_world_history:5987",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6662,
+    "example_id": "mmlu_subset:jurisprudence:6662",
+    "gold_label": "D",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1569,
+    "example_id": "mmlu_subset:computer_security:1569",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 6666,
+    "example_id": "mmlu_subset:jurisprudence:6666",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2743,
+    "example_id": "mmlu_subset:high_school_biology:2743",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 6646,
+    "example_id": "mmlu_subset:jurisprudence:6646",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6654,
+    "example_id": "mmlu_subset:jurisprudence:6654",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 5861,
+    "example_id": "mmlu_subset:high_school_world_history:5861",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2683,
+    "example_id": "mmlu_subset:high_school_biology:2683",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4376,
+    "example_id": "mmlu_subset:high_school_mathematics:4376",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 6016,
+    "example_id": "mmlu_subset:high_school_world_history:6016",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4345,
+    "example_id": "mmlu_subset:high_school_mathematics:4345",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 6564,
+    "example_id": "mmlu_subset:jurisprudence:6564",
+    "gold_label": "D",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2479,
+    "example_id": "mmlu_subset:formal_logic:2479",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 5927,
+    "example_id": "mmlu_subset:high_school_world_history:5927",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1870,
+    "example_id": "mmlu_subset:econometrics:1870",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1553,
+    "example_id": "mmlu_subset:computer_security:1553",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2913,
+    "example_id": "mmlu_subset:high_school_biology:2913",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1858,
+    "example_id": "mmlu_subset:econometrics:1858",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1543,
+    "example_id": "mmlu_subset:computer_security:1543",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 6583,
+    "example_id": "mmlu_subset:jurisprudence:6583",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6566,
+    "example_id": "mmlu_subset:jurisprudence:6566",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4794,
+    "example_id": "mmlu_subset:high_school_physics:4794",
+    "gold_label": "A",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2947,
+    "example_id": "mmlu_subset:high_school_biology:2947",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4806,
+    "example_id": "mmlu_subset:high_school_physics:4806",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1523,
+    "example_id": "mmlu_subset:computer_security:1523",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2513,
+    "example_id": "mmlu_subset:formal_logic:2513",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 5872,
+    "example_id": "mmlu_subset:high_school_world_history:5872",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1520,
+    "example_id": "mmlu_subset:computer_security:1520",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4360,
+    "example_id": "mmlu_subset:high_school_mathematics:4360",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2922,
+    "example_id": "mmlu_subset:high_school_biology:2922",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4426,
+    "example_id": "mmlu_subset:high_school_mathematics:4426",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4396,
+    "example_id": "mmlu_subset:high_school_mathematics:4396",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2472,
+    "example_id": "mmlu_subset:formal_logic:2472",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4424,
+    "example_id": "mmlu_subset:high_school_mathematics:4424",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4380,
+    "example_id": "mmlu_subset:high_school_mathematics:4380",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 5994,
+    "example_id": "mmlu_subset:high_school_world_history:5994",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1860,
+    "example_id": "mmlu_subset:econometrics:1860",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 5947,
+    "example_id": "mmlu_subset:high_school_world_history:5947",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2697,
+    "example_id": "mmlu_subset:high_school_biology:2697",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1568,
+    "example_id": "mmlu_subset:computer_security:1568",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1550,
+    "example_id": "mmlu_subset:computer_security:1550",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2852,
+    "example_id": "mmlu_subset:high_school_biology:2852",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1887,
+    "example_id": "mmlu_subset:econometrics:1887",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2848,
+    "example_id": "mmlu_subset:high_school_biology:2848",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1547,
+    "example_id": "mmlu_subset:computer_security:1547",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1483,
+    "example_id": "mmlu_subset:computer_security:1483",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4397,
+    "example_id": "mmlu_subset:high_school_mathematics:4397",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1558,
+    "example_id": "mmlu_subset:computer_security:1558",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4421,
+    "example_id": "mmlu_subset:high_school_mathematics:4421",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2494,
+    "example_id": "mmlu_subset:formal_logic:2494",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6586,
+    "example_id": "mmlu_subset:jurisprudence:6586",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6637,
+    "example_id": "mmlu_subset:jurisprudence:6637",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1524,
+    "example_id": "mmlu_subset:computer_security:1524",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 5862,
+    "example_id": "mmlu_subset:high_school_world_history:5862",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2535,
+    "example_id": "mmlu_subset:formal_logic:2535",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 2465,
+    "example_id": "mmlu_subset:formal_logic:2465",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4785,
+    "example_id": "mmlu_subset:high_school_physics:4785",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1834,
+    "example_id": "mmlu_subset:econometrics:1834",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 5915,
+    "example_id": "mmlu_subset:high_school_world_history:5915",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6591,
+    "example_id": "mmlu_subset:jurisprudence:6591",
+    "gold_label": "D",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6000,
+    "example_id": "mmlu_subset:high_school_world_history:6000",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6021,
+    "example_id": "mmlu_subset:high_school_world_history:6021",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 5910,
+    "example_id": "mmlu_subset:high_school_world_history:5910",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2538,
+    "example_id": "mmlu_subset:formal_logic:2538",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 5939,
+    "example_id": "mmlu_subset:high_school_world_history:5939",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4831,
+    "example_id": "mmlu_subset:high_school_physics:4831",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1526,
+    "example_id": "mmlu_subset:computer_security:1526",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4747,
+    "example_id": "mmlu_subset:high_school_physics:4747",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2783,
+    "example_id": "mmlu_subset:high_school_biology:2783",
+    "gold_label": "B",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4253,
+    "example_id": "mmlu_subset:high_school_mathematics:4253",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2520,
+    "example_id": "mmlu_subset:formal_logic:2520",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 2966,
+    "example_id": "mmlu_subset:high_school_biology:2966",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 5855,
+    "example_id": "mmlu_subset:high_school_world_history:5855",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4753,
+    "example_id": "mmlu_subset:high_school_physics:4753",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 5938,
+    "example_id": "mmlu_subset:high_school_world_history:5938",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4361,
+    "example_id": "mmlu_subset:high_school_mathematics:4361",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2816,
+    "example_id": "mmlu_subset:high_school_biology:2816",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2450,
+    "example_id": "mmlu_subset:formal_logic:2450",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 2529,
+    "example_id": "mmlu_subset:formal_logic:2529",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4750,
+    "example_id": "mmlu_subset:high_school_physics:4750",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6078,
+    "example_id": "mmlu_subset:high_school_world_history:6078",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6640,
+    "example_id": "mmlu_subset:jurisprudence:6640",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 5859,
+    "example_id": "mmlu_subset:high_school_world_history:5859",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1898,
+    "example_id": "mmlu_subset:econometrics:1898",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2870,
+    "example_id": "mmlu_subset:high_school_biology:2870",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2498,
+    "example_id": "mmlu_subset:formal_logic:2498",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6656,
+    "example_id": "mmlu_subset:jurisprudence:6656",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2510,
+    "example_id": "mmlu_subset:formal_logic:2510",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4308,
+    "example_id": "mmlu_subset:high_school_mathematics:4308",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2456,
+    "example_id": "mmlu_subset:formal_logic:2456",
+    "gold_label": "C",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 2810,
+    "example_id": "mmlu_subset:high_school_biology:2810",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 1530,
+    "example_id": "mmlu_subset:computer_security:1530",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1525,
+    "example_id": "mmlu_subset:computer_security:1525",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2492,
+    "example_id": "mmlu_subset:formal_logic:2492",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 2699,
+    "example_id": "mmlu_subset:high_school_biology:2699",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 2745,
+    "example_id": "mmlu_subset:high_school_biology:2745",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 5930,
+    "example_id": "mmlu_subset:high_school_world_history:5930",
+    "gold_label": "A",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6581,
+    "example_id": "mmlu_subset:jurisprudence:6581",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1916,
+    "example_id": "mmlu_subset:econometrics:1916",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 6025,
+    "example_id": "mmlu_subset:high_school_world_history:6025",
+    "gold_label": "B",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4818,
+    "example_id": "mmlu_subset:high_school_physics:4818",
+    "gold_label": "A",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6626,
+    "example_id": "mmlu_subset:jurisprudence:6626",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2838,
+    "example_id": "mmlu_subset:high_school_biology:2838",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 6608,
+    "example_id": "mmlu_subset:jurisprudence:6608",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4760,
+    "example_id": "mmlu_subset:high_school_physics:4760",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1501,
+    "example_id": "mmlu_subset:computer_security:1501",
+    "gold_label": "D",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2551,
+    "example_id": "mmlu_subset:formal_logic:2551",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1818,
+    "example_id": "mmlu_subset:econometrics:1818",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2836,
+    "example_id": "mmlu_subset:high_school_biology:2836",
+    "gold_label": "C",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4814,
+    "example_id": "mmlu_subset:high_school_physics:4814",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6052,
+    "example_id": "mmlu_subset:high_school_world_history:6052",
+    "gold_label": "D",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 2721,
+    "example_id": "mmlu_subset:high_school_biology:2721",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4749,
+    "example_id": "mmlu_subset:high_school_physics:4749",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 5932,
+    "example_id": "mmlu_subset:high_school_world_history:5932",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 6584,
+    "example_id": "mmlu_subset:jurisprudence:6584",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4234,
+    "example_id": "mmlu_subset:high_school_mathematics:4234",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4307,
+    "example_id": "mmlu_subset:high_school_mathematics:4307",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4339,
+    "example_id": "mmlu_subset:high_school_mathematics:4339",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 2534,
+    "example_id": "mmlu_subset:formal_logic:2534",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4284,
+    "example_id": "mmlu_subset:high_school_mathematics:4284",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1811,
+    "example_id": "mmlu_subset:econometrics:1811",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 2971,
+    "example_id": "mmlu_subset:high_school_biology:2971",
+    "gold_label": "A",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4394,
+    "example_id": "mmlu_subset:high_school_mathematics:4394",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4353,
+    "example_id": "mmlu_subset:high_school_mathematics:4353",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4410,
+    "example_id": "mmlu_subset:high_school_mathematics:4410",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 6650,
+    "example_id": "mmlu_subset:jurisprudence:6650",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6641,
+    "example_id": "mmlu_subset:jurisprudence:6641",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 1897,
+    "example_id": "mmlu_subset:econometrics:1897",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4854,
+    "example_id": "mmlu_subset:high_school_physics:4854",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 4884,
+    "example_id": "mmlu_subset:high_school_physics:4884",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1484,
+    "example_id": "mmlu_subset:computer_security:1484",
+    "gold_label": "B",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2502,
+    "example_id": "mmlu_subset:formal_logic:2502",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6668,
+    "example_id": "mmlu_subset:jurisprudence:6668",
+    "gold_label": "D",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 5867,
+    "example_id": "mmlu_subset:high_school_world_history:5867",
+    "gold_label": "D",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 4328,
+    "example_id": "mmlu_subset:high_school_mathematics:4328",
+    "gold_label": "B",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4826,
+    "example_id": "mmlu_subset:high_school_physics:4826",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1806,
+    "example_id": "mmlu_subset:econometrics:1806",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1554,
+    "example_id": "mmlu_subset:computer_security:1554",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1848,
+    "example_id": "mmlu_subset:econometrics:1848",
+    "gold_label": "C",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4281,
+    "example_id": "mmlu_subset:high_school_mathematics:4281",
+    "gold_label": "C",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 1518,
+    "example_id": "mmlu_subset:computer_security:1518",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2954,
+    "example_id": "mmlu_subset:high_school_biology:2954",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 6590,
+    "example_id": "mmlu_subset:jurisprudence:6590",
+    "gold_label": "C",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6606,
+    "example_id": "mmlu_subset:jurisprudence:6606",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 2468,
+    "example_id": "mmlu_subset:formal_logic:2468",
+    "gold_label": "A",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6603,
+    "example_id": "mmlu_subset:jurisprudence:6603",
+    "gold_label": "B",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4845,
+    "example_id": "mmlu_subset:high_school_physics:4845",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1561,
+    "example_id": "mmlu_subset:computer_security:1561",
+    "gold_label": "C",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 1863,
+    "example_id": "mmlu_subset:econometrics:1863",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1820,
+    "example_id": "mmlu_subset:econometrics:1820",
+    "gold_label": "B",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4243,
+    "example_id": "mmlu_subset:high_school_mathematics:4243",
+    "gold_label": "D",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4771,
+    "example_id": "mmlu_subset:high_school_physics:4771",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2469,
+    "example_id": "mmlu_subset:formal_logic:2469",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 1495,
+    "example_id": "mmlu_subset:computer_security:1495",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 4244,
+    "example_id": "mmlu_subset:high_school_mathematics:4244",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 4813,
+    "example_id": "mmlu_subset:high_school_physics:4813",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1876,
+    "example_id": "mmlu_subset:econometrics:1876",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 6651,
+    "example_id": "mmlu_subset:jurisprudence:6651",
+    "gold_label": "D",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4859,
+    "example_id": "mmlu_subset:high_school_physics:4859",
+    "gold_label": "A",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6601,
+    "example_id": "mmlu_subset:jurisprudence:6601",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4793,
+    "example_id": "mmlu_subset:high_school_physics:4793",
+    "gold_label": "B",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2539,
+    "example_id": "mmlu_subset:formal_logic:2539",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 2528,
+    "example_id": "mmlu_subset:formal_logic:2528",
+    "gold_label": "B",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 6611,
+    "example_id": "mmlu_subset:jurisprudence:6611",
+    "gold_label": "A",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 6592,
+    "example_id": "mmlu_subset:jurisprudence:6592",
+    "gold_label": "D",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4839,
+    "example_id": "mmlu_subset:high_school_physics:4839",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1567,
+    "example_id": "mmlu_subset:computer_security:1567",
+    "gold_label": "A",
+    "subject": "computer_security"
+  },
+  {
+    "dataset_index": 2744,
+    "example_id": "mmlu_subset:high_school_biology:2744",
+    "gold_label": "D",
+    "subject": "high_school_biology"
+  },
+  {
+    "dataset_index": 4866,
+    "example_id": "mmlu_subset:high_school_physics:4866",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 1896,
+    "example_id": "mmlu_subset:econometrics:1896",
+    "gold_label": "D",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4849,
+    "example_id": "mmlu_subset:high_school_physics:4849",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 6594,
+    "example_id": "mmlu_subset:jurisprudence:6594",
+    "gold_label": "D",
+    "subject": "jurisprudence"
+  },
+  {
+    "dataset_index": 4780,
+    "example_id": "mmlu_subset:high_school_physics:4780",
+    "gold_label": "C",
+    "subject": "high_school_physics"
+  },
+  {
+    "dataset_index": 2504,
+    "example_id": "mmlu_subset:formal_logic:2504",
+    "gold_label": "D",
+    "subject": "formal_logic"
+  },
+  {
+    "dataset_index": 4374,
+    "example_id": "mmlu_subset:high_school_mathematics:4374",
+    "gold_label": "A",
+    "subject": "high_school_mathematics"
+  },
+  {
+    "dataset_index": 5990,
+    "example_id": "mmlu_subset:high_school_world_history:5990",
+    "gold_label": "C",
+    "subject": "high_school_world_history"
+  },
+  {
+    "dataset_index": 1877,
+    "example_id": "mmlu_subset:econometrics:1877",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 1882,
+    "example_id": "mmlu_subset:econometrics:1882",
+    "gold_label": "A",
+    "subject": "econometrics"
+  },
+  {
+    "dataset_index": 4860,
+    "example_id": "mmlu_subset:high_school_physics:4860",
+    "gold_label": "D",
+    "subject": "high_school_physics"
+  }
+]

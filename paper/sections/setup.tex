@@ -1,0 +1,15 @@
+\section{Experimental Setup}
+\textbf{Models.}
+We evaluate two instruct-tuned models under deterministic inference settings: Gemma-2-2B and Llama-3-8B \cite{gemma2024,llama32024} (4-bit quantized runtime in the artifact pipeline).
+
+\textbf{Tasks.}
+We use BoolQ, ARC-Challenge (4-choice filtered), and an 8-subject MMLU subset, each with deterministic slice selection and checksums.
+
+\textbf{Prompting and scope constraints.}
+Prompts are plain text (no chat templates), with fixed scaffold bytes and scope-only operator application: BoolQ scope includes passage+question; ARC/MMLU scope includes question only.
+
+\textbf{Statistics.}
+Primary confidence intervals are bootstrap-based with stratification by gold label. Multiple-comparison handling follows a precommitted analysis plan for primary outputs \cite{benjamini1995}; exploratory per-cell significance is separated.
+
+\textbf{Artifact volume.}
+The current run contains 36{,}820 gated per-example rows and complete outputs for tables, figures, drop logs, and gate evidence.

@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/ria/log_schema_v1_1.json",
+  "title": "RIA JSONL log schema (v1.1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "run_id",
+    "git_commit",
+    "timestamp_utc",
+    "model_id",
+    "model_revision",
+    "quantization",
+    "task_id",
+    "dataset",
+    "split",
+    "subject",
+    "example_id",
+    "template_id",
+    "operator_name",
+    "operator_params",
+    "placement_seed_offset",
+    "canon_policy",
+    "prompt_sha256",
+    "prompt_scaffold_sha256",
+    "options_block_sha256",
+    "answer_marker_sha256",
+    "max_seq_len",
+    "safety_margin",
+    "max_option_len_tokens",
+    "orig_prompt_len_tokens",
+    "kept_len_tokens",
+    "was_truncated",
+    "trunc_suffix_sha256",
+    "scope_clean_semcanon_sha256",
+    "scope_variant_semcanon_sha256",
+    "semantics_violation",
+    "violation_reason",
+    "option_token_lens",
+    "option_token_len_equal",
+    "length_disparity",
+    "operator_applied",
+    "event_count",
+    "event_hist_20",
+    "event_positions_sample",
+    "options",
+    "option_token_ids",
+    "option_scores",
+    "pred_label",
+    "gold_label",
+    "correct",
+    "margin",
+    "top1_score",
+    "top2_score",
+    "td_lcs_scope",
+    "td_edit_scope",
+    "char_edit_rate_scope"
+  ],
+  "properties": {
+    "run_id": { "type": "string", "minLength": 1 },
+    "git_commit": { "type": "string", "minLength": 7 },
+    "timestamp_utc": { "type": "string", "minLength": 10 },
+
+    "model_id": { "type": "string", "minLength": 1 },
+    "model_revision": { "type": "string" },
+    "quantization": { "type": "string" },
+
+    "task_id": { "type": "string", "minLength": 1 },
+    "dataset": { "type": "string" },
+    "split": { "type": "string" },
+    "subject": { "type": ["string", "null"] },
+    "example_id": { "type": "string", "minLength": 1 },
+
+    "template_id": { "type": "string", "enum": ["A", "B"] },
+
+    "operator_name": { "type": "string" },
+    "operator_params": { "type": "object" },
+    "placement_seed_offset": { "type": "integer", "minimum": 0 },
+    "canon_policy": { "type": "string", "enum": ["none", "min", "full"] },
+
+    "prompt_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "prompt_scaffold_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "options_block_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "answer_marker_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+
+    "max_seq_len": { "type": "integer", "minimum": 1 },
+    "safety_margin": { "type": "integer", "minimum": 0 },
+    "max_option_len_tokens": { "type": "integer", "minimum": 1 },
+    "orig_prompt_len_tokens": { "type": "integer", "minimum": 0 },
+    "kept_len_tokens": { "type": "integer", "minimum": 0 },
+    "was_truncated": { "type": "boolean" },
+    "trunc_suffix_sha256": { "type": "string" },
+
+    "scope_clean_semcanon_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "scope_variant_semcanon_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "semantics_violation": { "type": "boolean" },
+    "violation_reason": { "type": ["string", "null"] },
+
+    "option_token_lens": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["A", "B"],
+      "properties": {
+        "A": { "type": "integer", "minimum": 1 },
+        "B": { "type": "integer", "minimum": 1 },
+        "C": { "type": ["integer", "null"], "minimum": 1 },
+        "D": { "type": ["integer", "null"], "minimum": 1 }
+      }
+    },
+    "option_token_len_equal": { "type": "boolean" },
+    "length_disparity": { "type": "integer", "minimum": 0 },
+
+    "operator_applied": { "type": "boolean" },
+    "event_count": { "type": "integer", "minimum": 0 },
+    "event_hist_20": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": { "type": "integer", "minimum": 0 }
+    },
+    "event_positions_sample": {
+      "type": "array",
+      "maxItems": 10,
+      "items": { "type": "integer", "minimum": 0 }
+    },
+
+    "options": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": "string" }
+    },
+    "option_token_ids": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "array",
+        "minItems": 1,
+        "items": { "type": "integer" }
+      }
+    },
+    "option_scores": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": "number" }
+    },
+
+    "pred_label": { "type": "string" },
+    "gold_label": { "type": "string" },
+    "correct": { "type": "boolean" },
+
+    "margin": { "type": "number" },
+    "top1_score": { "type": "number" },
+    "top2_score": { "type": "number" },
+
+    "td_lcs_scope": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "td_edit_scope": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+    "char_edit_rate_scope": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+  }
+}

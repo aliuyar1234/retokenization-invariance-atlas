@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as follows."
+title: "RIA: Retokenization Invariance Atlas"
+type: software
+authors:
+  - family-names: "Uyar"
+    given-names: "Ali"
+    affiliation: "Independent Researcher"
+license: "MIT"
+version: "1.0.0"
+date-released: 2026-02-18
+repository-code: "https://github.com/aliuyar1234/retokenization-invariance-atlas"
+url: "https://github.com/aliuyar1234/retokenization-invariance-atlas"
+abstract: "Deterministic framework for auditing retokenization sensitivity in closed-form LLM evaluation."

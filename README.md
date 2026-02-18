@@ -4,6 +4,7 @@
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)
 ![Status](https://img.shields.io/badge/Status-Research%20Artifact-6f42c1.svg)
 ![Reproducibility](https://img.shields.io/badge/Reproducibility-Gated%20Pipeline-2ea44f.svg)
+[![Paper PDF](https://img.shields.io/badge/Paper-PDF-red.svg)](https://github.com/aliuyar1234/retokenization-invariance-atlas/raw/main/paper/ria-paper.pdf)
 
 RIA is a deterministic evaluation framework for measuring how semantics-preserving formatting changes affect closed-form LLM QA outcomes. The project produces auditable evidence for tokenization sensitivity, robustness ablations, and mitigation behavior.
 
@@ -70,6 +71,7 @@ make paper
 
 Final PDF output:
 - `paper/ria-paper.pdf`
+- Direct download: `https://github.com/aliuyar1234/retokenization-invariance-atlas/raw/main/paper/ria-paper.pdf`
 
 ## Reproducibility Notes
 - Gates and thresholds are defined in `docs/design/gates.md`.
@@ -77,7 +79,21 @@ Final PDF output:
 - Generated run outputs are intentionally ignored via `.gitignore` to keep the repository clean; regenerate locally from scripts when needed.
 
 ## Citation
-If you use this repository, cite the RIA preprint/manuscript in `paper/` and reference the deterministic specification in `docs/design/spec_v1_1.md`.
+GitHub now provides a citation panel for this repo via `CITATION.cff`.
+
+If you use this work, please cite:
+
+```bibtex
+@software{uyar2026ria,
+  author       = {Uyar, Ali},
+  title        = {RIA: Retokenization Invariance Atlas},
+  year         = {2026},
+  version      = {1.0.0},
+  url          = {https://github.com/aliuyar1234/retokenization-invariance-atlas}
+}
+```
+
+For manuscript-level claims, also reference the paper source in `paper/` and the deterministic specification in `docs/design/spec_v1_1.md`.
 
 ## License
 MIT License. See `LICENSE`.

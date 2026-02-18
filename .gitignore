@@ -45,6 +45,7 @@ models/
 *.nav
 *.out
 *.pdf
+!paper/ria-paper.pdf
 *.snm
 *.synctex.gz
 *.toc

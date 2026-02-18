@@ -4,6 +4,8 @@
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)
 ![Status](https://img.shields.io/badge/Status-Research%20Artifact-6f42c1.svg)
 ![Reproducibility](https://img.shields.io/badge/Reproducibility-Gated%20Pipeline-2ea44f.svg)
+[![Release](https://img.shields.io/github/v/release/aliuyar1234/retokenization-invariance-atlas?label=Release)](https://github.com/aliuyar1234/retokenization-invariance-atlas/releases)
+[![DOI](https://zenodo.org/badge/1160933517.svg)](https://doi.org/10.5281/zenodo.18682875)
 [![Paper PDF](https://img.shields.io/badge/Paper-PDF-red.svg)](https://github.com/aliuyar1234/retokenization-invariance-atlas/raw/main/paper/ria-paper.pdf)
 
 RIA is a deterministic evaluation framework for measuring how semantics-preserving formatting changes affect closed-form LLM QA outcomes. The project produces auditable evidence for tokenization sensitivity, robustness ablations, and mitigation behavior.
